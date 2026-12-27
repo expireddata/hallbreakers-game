@@ -63,6 +63,28 @@ section,footer{padding:clamp(56px,8vw,112px) max(20px,calc(50vw - 580px))}
 .relics h3{font-size:19px;color:var(--owed);margin-bottom:.35em}
 .relics p{font-size:16.5px;line-height:1.5;margin:0}
 
+.wide{width:100%;margin:12px 0 48px}
+.sub{font-size:clamp(23px,2.8vw,30px);margin:56px 0 .6em}
+.mine{background:linear-gradient(var(--night),#15140f 12%,#15140f 88%,var(--night))}
+.mine>.last+.wide{margin-top:64px}
+.five{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:48px 40px;margin-top:40px}
+.five article{border-top:1px solid #ffffff2e;padding-top:22px}
+.five img{width:100%;aspect-ratio:3/4;object-fit:cover;margin-bottom:22px}
+.five .role{color:var(--dim);font-style:italic;margin:.2em 0 1em}
+.five .says{font:400 20px/1.35 Metamorphous,Georgia,serif;margin:0}
+.kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:36px 40px;list-style:none;margin:36px 0 0;padding:0}
+.kit li{display:grid;grid-template-columns:72px 1fr;gap:18px;align-items:start}
+.kit img{width:72px}
+.kit h3{font-size:20px;margin-bottom:.3em}
+.kit p{font-size:17px;line-height:1.5;margin:0 0 .4em}
+.kit .how{color:var(--dim)}
+.auras{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+
+.camp dl{margin:0}
+.camp dl div{padding:14px 0;border-top:1px solid #ffffff1f}
+.camp dt{font-family:Metamorphous,Georgia,serif}
+.camp dd{margin:4px 0 0;color:var(--dim)}
+
 .trades{background:var(--iron)}
 .trades dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:0 64px;margin:32px 0 0}
 .trades dl div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:14px 0;border-top:1px solid #ffffff1f}
@@ -93,7 +115,7 @@ footer p{margin:0 auto}
 	<p>Every midwinter the windows of a dead man’s hall light up. Go in as his guests, and collect what he owes.</p>
 	<a class="button" href="https://github.com/expireddata/hallbreakers-game/releases/latest/download/HallbreakersSetup.exe">Download for Windows</a>
 	<p class="small">Co-op raids for one to four players. Bots fill the empty seats.</p>
-	<nav aria-label="On this page"><a href="#feast">The feast</a><a href="#keepers">Who kept the secret</a><a href="#relics">Relics</a><a href="#install">How to install</a></nav>
+	<nav aria-label="On this page"><a href="#feast">The feast</a><a href="#mine">The mine</a><a href="#weapons">Weapons</a><a href="#relics">Relics</a><a href="#install">How to install</a></nav>
 </header>
 <main>
 <section class="who"><div class="pair">
@@ -133,7 +155,7 @@ footer p{margin:0 auto}
 </section>
 
 <section class="keeper vermund" id="keepers"><div class="pair">
-	<img src="vermund.webp" width="382" height="712" loading="lazy" alt="Vermund, a broad grey man in a closed iron helm and hide coat, his large hands empty">
+	<img src="vermund.webp" width="800" height="1067" loading="lazy" alt="Vermund, a huge stooped man in a closed iron helm, other people’s weapons in a frame on his back, holding a sword across his open hands">
 	<div>
 		<h2>Vermund Safe-Hands</h2>
 		<p class="role">The doorkeeper, in the weapon porch</p>
@@ -155,7 +177,7 @@ footer p{margin:0 auto}
 		<blockquote>“I only did the counting.”</blockquote>
 		<p class="small">What she tells herself</p>
 	</div>
-	<img src="asvor.webp" width="362" height="699" loading="lazy" alt="Asvor, a gaunt upright woman in a headcloth and a chalk-dusted apron">
+	<img src="asvor.webp" width="800" height="1067" loading="lazy" alt="Asvor, a gaunt woman in a headcloth and a chalk-dusted apron, reading a notched staff among empty shelves, a ring of keys hanging from her hand">
 </div></section>
 
 <section class="keeper hroald"><div class="pair">
@@ -171,9 +193,66 @@ footer p{margin:0 auto}
 	</div>
 </div></section>
 
+<section class="mine" id="mine">
+	<h2>The knocking at Nonebelow</h2>
+	<img class="wide" src="mine.webp" loading="lazy" alt="The boarded shaft of the mine on a grey morning, a few planks broken open and lamp light rising through the gap">
+	<div class="pair" style="align-items:start">
+		<div>
+			<p>A silver mine, in a high valley that has nothing else. Each evening great fires were lit against the rock to crack it, and the smoke killed anyone still inside. So the mine had one law: take a token off the board when you go down, and hang it back when you come up.</p>
+			<p>Before the fires were lit, a caller shouted down the shaft three times, “Who is below?” Only silence allowed the answer: “None below!” The whole valley heard it every evening. It meant that everyone was home.</p>
+		</div>
+		<div>
+			<p>One autumn evening the fire got into the timber and ran. Thirty-one people had not come up. Nobody could have lived through the smoke, it was said, and closing the shaft would starve the fire and save the rest of the mine. So it was closed.</p>
+			<p>In the morning the knocking began.</p>
+		</div>
+	</div>
+	
+	<div class="pair" style="align-items:start">
+		<p>Opening the shaft meant letting the air back in, and saying that they had been closed in alive. It was put off until the next day. The knocking went on for nine days, slower each day. The families were told it was the rock, settling as it cooled.</p>
+		<p>On the tenth day it had stopped, and all thirty-one tokens hung on the board. Lately the valley can hear it again. Nobody invites you down there. You are the rescue, and you are very late.</p>
+	</div>
+	<p class="last">On any of nine mornings, one person could have changed it.</p>
+	<img class="wide" src="mine_fight.webp" width="1600" height="900" loading="lazy" alt="The game: a party split between two rooms of the bellows house fights Una on one side of a timber wall and Ulfar on the other">
+	<h2 id="closers">Those who closed it</h2>
+	<p>Each of them had one thing that could have brought somebody up. Each has a reason, and every reason was nearly true.</p>
+	<div class="five">
+		<article><img class="wide" src="hallvard.webp" loading="lazy" alt="Hallvard, a stooped, broad winchman wound in his own rope, looking back over his shoulder">
+			<h3>Hallvard Short-Rope</h3>
+			<p class="role">The winchman, at the shaft head</p>
+			<p>He worked the hoist. When the fire ran he sent up silver before people. Then he said that the rope would not reach the bottom.</p>
+			<p class="says">“It was too short.”</p>
+		</article>
+		<article><img class="wide" src="oddny.webp" loading="lazy" alt="Oddny, very tall and thin, her head tilted, rags stuffed in her ears">
+			<h3>Oddny Only-Stone</h3>
+			<p class="role">The caller, in the listening gallery</p>
+			<p>She had the best ears in the valley. She heard every knock and counted them, and told the families what they were hearing.</p>
+			<p class="says">“It is only stone.”</p>
+		</article>
+		<article><img class="wide" src="twins.webp" loading="lazy" alt="The twins Una and Ulfar back to back, each with one enormous leg">
+			<h3>Una and Ulfar Turnabout</h3>
+			<p class="role">The twins, in the bellows house</p>
+			<p>They trod the great bellows in turns, and gave the mine its air. Each of them stopped, and each says that the other stopped first.</p>
+			<p class="says">“I only stopped because you had.”</p>
+		</article>
+		<article><img class="wide" src="kolbein.webp" loading="lazy" alt="Kolbein, a gigantic carpenter with nails between his lips, one hand on a boarded wall">
+			<h3>Kolbein Last-Nail</h3>
+			<p class="role">The timberman, in the propped hall</p>
+			<p>He took the props out of the lower galleries to board up the shaft. As he drove the last nail, he felt hands on the other side.</p>
+			<p class="says">“Someone had to make it safe.”</p>
+		</article>
+		<article><img class="wide" src="steinvor.webp" loading="lazy" alt="Steinvor, small and upright under a miner’s hood, a hand held up beside her face">
+			<h3>Steinvor Look-Away</h3>
+			<p class="role">The owner, in the lowest gallery</p>
+			<p>She gave the order, and that may even have been right. Then the knocking began. She set aside silver for thirty-one families, and thought that would settle it.</p>
+			<p class="says">“They were already dead.”</p>
+		</article>
+	</div>
+</section>
+
 <section id="relics">
 	<h2>What leaves the hall</h2>
-	<p>Nobody used to leave Neverbare without a gift. On the last night nobody left at all. Win the raid and a chest stands ready for every guest he owed. Most hold only silver. Now and then one glows purple, the light of a debt really being paid, and what lies inside is evidence. The mine called Nonebelow pays its own.</p>
+	<p>Nobody used to leave Neverbare without a gift. On the last night nobody left at all. Win the raid and a chest stands ready for every guest he owed. Most hold only silver. Now and then one glows purple, the light of a debt really being paid, and what lies inside is evidence.</p>
+	<h3 class="sub">From Neverbare</h3>
 	<ul class="relics"><li><img src="supper_knives.png" width="256" height="256" loading="lazy" alt=""><div><h3>Supper Knives</h3><p>Pulled from Hroald's back. The guests had left their swords at the door, so they fought with what was beside their plates.</p></div></li>
 <li><img src="doorkept_pair.png" width="256" height="256" loading="lazy" alt=""><div><h3>Doorkept Pair</h3><p>One knife from each of two feuding families, left at the door for the sake of peace. Nobody came back for them.</p></div></li>
 <li><img src="clawed_door.png" width="256" height="256" loading="lazy" alt=""><div><h3>The Clawed Door</h3><p>Cut from the doors Hroald barred. The marks low down were made by hands. It kept them in once. Now it keeps him out.</p></div></li>
@@ -187,8 +266,10 @@ footer p{margin:0 auto}
 <li><img src="store_key.png" width="256" height="256" loading="lazy" alt=""><div><h3>Key to the Empty Store</h3><p>The bride went to fetch more wine. There was no wine, no grain, nothing but bare shelves. She kept the key as proof.</p></div></li>
 <li><img src="true_verse.png" width="256" height="256" loading="lazy" alt=""><div><h3>The True Verse</h3><p>The skald was paid to praise the feast and wrote this instead. It is short, it is accurate, and it was never sung.</p></div></li>
 <li><img src="unpaid_tally.png" width="256" height="256" loading="lazy" alt=""><div><h3>The Unpaid Tally</h3><p>A stick with a notch for every debt Hroald hid. He ran out of stick long before the wedding.</p></div></li>
-<li><img src="bread_and_salt.png" width="256" height="256" loading="lazy" alt=""><div><h3>Bread and Salt</h3><p>Whoever eats a host's bread and salt is safe under his roof. The guests ate it. They are owed one life each, and lend you theirs.</p></div></li>
-<li><img src="drawn_nails.png" width="256" height="256" loading="lazy" alt=""><div><h3>The Drawn Nails</h3><p>Kolbein drove them into the boards over the shaft. Somebody worked these two loose again, from the other side.</p></div></li>
+<li><img src="bread_and_salt.png" width="256" height="256" loading="lazy" alt=""><div><h3>Bread and Salt</h3><p>Whoever eats a host's bread and salt is safe under his roof. The guests ate it. They are owed one life each, and lend you theirs.</p></div></li></ul>
+	<h3 class="sub">From Nonebelow</h3>
+	<p>In the pay office, silver was set aside for thirty-one families. What glows there could have brought somebody up, or belonged to someone who waited.</p>
+	<ul class="relics"><li><img src="drawn_nails.png" width="256" height="256" loading="lazy" alt=""><div><h3>The Drawn Nails</h3><p>Kolbein drove them into the boards over the shaft. Somebody worked these two loose again, from the other side.</p></div></li>
 <li><img src="hoist_hooks.png" width="256" height="256" loading="lazy" alt=""><div><h3>The Hoist Hooks</h3><p>They held the baskets. On the last evening Hallvard hung the silver on them first, and there was no time for a second load.</p></div></li>
 <li><img src="pit_prop.png" width="256" height="256" loading="lazy" alt=""><div><h3>The Pulled Prop</h3><p>It stood under the lowest gallery until Kolbein wanted timber. It still holds up whatever leans on it.</p></div></li>
 <li><img src="muffled_bell.png" width="256" height="256" loading="lazy" alt=""><div><h3>The Muffled Bell</h3><p>Oddny tied up the clapper on the second day, so that nobody could answer by mistake. Beaten flat, it keeps other things out.</p></div></li>
@@ -203,6 +284,26 @@ footer p{margin:0 auto}
 <li><img src="two_tokens.png" width="256" height="256" loading="lazy" alt=""><div><h3>Two Tokens</h3><p>Two brothers tied theirs together before going down, so that nobody could hang up one without the other. Steinvor hung up both.</p></div></li>
 <li><img src="first_load.png" width="256" height="256" loading="lazy" alt=""><div><h3>The First Load</h3><p>One bar of the silver that came up while thirty-one people waited underneath it. It weighs more than it should.</p></div></li>
 <li><img src="call_bell.png" width="256" height="256" loading="lazy" alt=""><div><h3>The Third Call</h3><p>The caller asked three times who was below, and rang after each. The last evening it was rung twice.</p></div></li></ul>
+</section>
+
+<section class="weapons" id="weapons">
+	<h2>What they carry</h2>
+	<p>Nobody who was failed by a lord ever owned a sword. Hallbreakers fight with what the people they stand for had to hand. Take up any of the five, and any four skills you have learned.</p>
+	<ul class="kit">
+		<li><img src="weapon_assassin.png" width="128" height="128" loading="lazy" alt=""><div><h3>Daggers</h3><p>A servant’s tool, and the only blade nobody thinks to ask for at a door.</p><p class="how">Quick, and cruel from behind.</p></div></li>
+		<li><img src="weapon_bulwark.png" width="128" height="128" loading="lazy" alt=""><div><h3>Shield and hammer</h3><p>A door taken off its hinges, and what took it off. If a lord will not shelter people, somebody else has to carry the door.</p><p class="how">Slow, crushing blows. Stand your ground and answer what is aimed at it.</p></div></li>
+		<li><img src="weapon_binder.png" width="128" height="128" loading="lazy" alt=""><div><h3>Hook and line</h3><p>What a harbour keeps by the water to pull people out. They do not let go, and that is the danger: a line holds both ends.</p><p class="how">Keep it taut, then haul. Too close it hangs slack, too far it snaps.</p></div></li>
+		<li><img src="weapon_brewer.png" width="128" height="128" loading="lazy" alt=""><div><h3>Ladle and cask</h3><p>What is left of a kitchen that fed everyone. A shared drink is the oldest promise there is.</p><p class="how">Your blows strengthen the brew. Serve it before it sours, and everyone near you heals and hits harder.</p></div></li>
+		<li><img src="weapon_berserker.png" width="128" height="128" loading="lazy" alt=""><div><h3>Felling axe</h3><p>What the hall was built with. Somebody cut every post and beam of it, and was never asked inside.</p><p class="how">You cannot stop a swing once it begins, so know when there is time for it.</p></div></li>
+	</ul>
+	<h3 class="sub">Four things to hold about you</h3>
+	<p>They bring more than a trade from the dead. An aura does to a lord what was done to the people you stand for. Hold one at a time, and change whenever you like.</p>
+	<ul class="kit auras">
+		<li><img src="aura_death.png" width="128" height="128" loading="lazy" alt=""><div><h3>Death</h3><p>Someone behind you strikes too.</p></div></li>
+		<li><img src="aura_iron.png" width="128" height="128" loading="lazy" alt=""><div><h3>Iron</h3><p>The weight of what guests were made to hand over. Your hits build armour.</p></div></li>
+		<li><img src="aura_frost.png" width="128" height="128" loading="lazy" alt=""><div><h3>Frost</h3><p>A winter night outside a barred door. It takes its time, and then it breaks things.</p></div></li>
+		<li><img src="aura_oath.png" width="128" height="128" loading="lazy" alt=""><div><h3>Oath</h3><p>A word that was kept. Your skills come back sooner.</p></div></li>
+	</ul>
 </section>
 
 <section class="trades">
@@ -224,19 +325,36 @@ footer p{margin:0 auto}
 	</dl>
 </section>
 
+<section class="camp" id="camp">
+	<img class="wide" src="camp.webp" width="1344" height="756" loading="lazy" alt="The camp at night: hooded hallbreakers round a fire in the snow, a lit hall door on one side and an open mine shaft on the other">
+	<div class="pair" style="align-items:start">
+		<div>
+			<h2>The camp outside</h2>
+			<p>Trodden snow and one fire. This is where you wake at dawn when a claim goes badly. One path leads to Hroald’s door and the other to the shaft. Meet your party here, and walk in together.</p>
+			<p>Bersi Last-In teaches at the edge of the light. At every door he let the others go in first, and one winter night it was barred while he still stood holding it for somebody. He will show you how to use any weapon. He never praises further than “You will do”.</p>
+		</div>
+		<dl>
+			<div><dt>Training</dt><dd>Each weapon grows on its own. Bosses give experience, silver pays the teachers, and you choose what they teach.</dd></div>
+			<div><dt>Hard</dt><dd>Neverbare has a harder night. Great blows come that no dash or block will stop, each of its three has one thing left to do at the very end, and rare finds are likelier.</dd></div>
+			<div><dt>Scoreboard</dt><dd>Your fastest nights against everyone else’s, for each raid and each boss. Nothing is sent unless you say yes.</dd></div>
+			<div><dt>Company</dt><dd>One to four players online or on the same network. Bots take the empty seats, and stand in for anyone who drops out.</dd></div>
+			<div><dt>Controls</dt><dd>Keyboard and mouse, with keys you can change, or a controller.</dd></div>
+		</dl>
+	</div>
+</section>
+
 <section class="play" id="install">
 	<h2>Take up the claim</h2>
 	<img src="fight.webp" width="1600" height="861" loading="lazy" alt="The game: a party fights Hroald on the round stone floor of his hall while green hands reach up through it">
 	<div class="pair">
 		<div>
-			<p>Two raids. A Night at Neverbare is three halls: the weapon porch, the storehouse and the feast. Nine Days’ Knocking goes down five more, into a silver mine that was closed with thirty-one people inside, and nobody there can be everywhere at once. Bring daggers, a shield, a hook and line, a ladle and cask or a felling axe, and four skills. Play alone with bots, or with up to three friends.</p>
+			<p>Two raids. A Night at Neverbare is three halls: the weapon porch, the storehouse and the feast. Nine Days’ Knocking goes down five more, and nobody there can be everywhere at once. Play alone with bots, or with up to three friends.</p>
 			<p>If you fall, an open claim won’t let you die. You wake outside at dawn and try again.</p>
 			<p style="margin-top:32px"><a class="button" href="https://github.com/expireddata/hallbreakers-game/releases/latest/download/HallbreakersSetup.exe">Download for Windows</a></p>
 			<p class="small">The installer is small. It fetches the rest of the game, a few hundred MB.</p>
 		</div>
 		<ol style="margin-top:0">
 			<li>Run the installer. Windows may say it does not recognise the app. Choose <b>More info</b>, then <b>Run anyway</b>.</li>
-			<li>Enter the server address you got from whoever invited you.</li>
 			<li>Start Hallbreakers from its shortcut. It checks for updates each time and downloads only what changed.</li>
 		</ol>
 	</div>
